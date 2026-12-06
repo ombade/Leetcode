@@ -263,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0025-reverse-nodes-in-k-group](https://github.com/ombade/Leetcode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/ombade/Leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/ombade/Leetcode/tree/master/0206-reverse-linked-list) |
+| [0394-decode-string](https://github.com/ombade/Leetcode/tree/master/0394-decode-string) |
 | [1922-count-good-numbers](https://github.com/ombade/Leetcode/tree/master/1922-count-good-numbers) |
 ## String
 |  |
@@ -283,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | [0344-reverse-string](https://github.com/ombade/Leetcode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/ombade/Leetcode/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/ombade/Leetcode/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/ombade/Leetcode/tree/master/0394-decode-string) |
 | [0535-encode-and-decode-tinyurl](https://github.com/ombade/Leetcode/tree/master/0535-encode-and-decode-tinyurl) |
 | [1021-remove-outermost-parentheses](https://github.com/ombade/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1189-maximum-number-of-balloons](https://github.com/ombade/Leetcode/tree/master/1189-maximum-number-of-balloons) |
@@ -356,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! -
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ombade/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0232-implement-queue-using-stacks](https://github.com/ombade/Leetcode/tree/master/0232-implement-queue-using-stacks) |
+| [0394-decode-string](https://github.com/ombade/Leetcode/tree/master/0394-decode-string) |
 | [0682-baseball-game](https://github.com/ombade/Leetcode/tree/master/0682-baseball-game) |
 | [1021-remove-outermost-parentheses](https://github.com/ombade/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ombade/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
