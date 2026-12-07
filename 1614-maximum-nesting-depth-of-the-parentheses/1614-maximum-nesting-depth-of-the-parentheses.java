@@ -1,26 +1,21 @@
 class Solution {
     public int maxDepth(String s) {
-       int maxcnt = 0;
-       int cnt = 0;
-       for(char c : s.toCharArray())
-       {
 
-        if(c == '(')
-        {cnt++;
-           maxcnt= Math.max(cnt ,maxcnt);
-           
-        }
-        else if (c == ')')
+        int maxdept = 0;
+        int cnt = 0;
+        for(char ch : s.toCharArray())
         {
-            cnt--;
+            if(ch == '(')
+            {
+                cnt++;
+                maxdept = Math.max(maxdept, cnt);
+            }
+            else if(ch == ')')
+            {
+                cnt--;
+            }
         }
-        else
-        {
-            cnt++;
-            cnt--;
-        }
-
-       } 
-       return maxcnt;
+        return maxdept;
+        
     }
 }
